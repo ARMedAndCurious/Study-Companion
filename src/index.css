@@ -1,0 +1,39 @@
+:root {
+  --bg-color: #f8fafc;
+  --bg-gradient: linear-gradient(135deg, #eef2f3 0%, #8e9eab 100%);
+  --bg-gradient: linear-gradient(135deg, #f6f8fd 0%, #f1f5f9 100%);
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --card-bg: #ffffff;
+  --border-color: #e2e8f0;
+  --primary-color: #6366f1; /* Indigo */
+  --primary-hover: #4f46e5;
+  --danger-color: #f43f5e; /* Rose */
+  --danger-hover: #e11d48;
+  --success-color: #10b981; /* Emerald */
+  --warning-color: #f59e0b; /* Amber */
+  
+  --priority-high: #ffe4e6;
+  --priority-high-text: #e11d48;
+  --priority-medium: #fef3c7;
+  --priority-medium-text: #d97706;
+  --priority-low: #d1fae5;
+  --priority-low-text: #059669;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg-gradient);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  width: 100%;
+}
